@@ -1,0 +1,10 @@
+{
+	"folders": [
+		{
+			"path": "../game"
+		}
+	],
+	"settings": {
+		"python-envs.defaultEnvManager": "ms-python.python:system"
+	}
+}

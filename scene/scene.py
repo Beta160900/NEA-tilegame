@@ -7,8 +7,10 @@ class scene_manager:
     def add_scene(self, scene):
         self.__map[scene.get_name()] = len(self.__scenes)
         self.__scenes.append(scene)
-    def change_scene(self, name):
+    def change_scene(self, name, **data):
         self.__current = self.__scenes[self.__map[name]]
+        if hasattr(self.__current, "on_enter"):
+            self.__current.on_enter(**data)
     def handle_events(self, event):
         if self.__current:
             self.__current.handle_events(event)
