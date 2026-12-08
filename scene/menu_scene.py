@@ -32,6 +32,7 @@ class menu_scene:
             if self.__custom_btn.collidepoint(event.pos):
                 print("custom mode clicked")
                 # later: self.__manager.change_scene("custom")
+                self.__manager.change_scene("custom")
             elif self.__ready_btn.collidepoint(event.pos):
                 print("ready mode clicked")
                 self.__manager.change_scene("ready")
